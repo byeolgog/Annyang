@@ -1,6 +1,6 @@
 # 오늘춥나?? — 안양대 캠퍼스 체감온도 AI
 
-### [서비스 바로 보기](https://byeolgog.github.io/perceived-temperature-forAyu/)
+### [서비스 바로 보기](https://byeolgog.github.io/Annyang/)
 
 2026 안양대학교 AI 경진대회 프로젝트(AI26-016, 팀 환전)입니다.
 
